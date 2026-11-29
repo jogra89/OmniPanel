@@ -4,11 +4,11 @@
 
 OmniPanel is a free comic reader for Android and Windows 11. Open a local comic, read the whole page or follow its panels, and pick up where you left off. Your comics stay in the folders you choose.
 
-**[Download OmniPanel 1.0.32 for Android](https://github.com/jogra89/OmniPanel/releases/download/v1.0.32/OmniPanel-1.0.32.apk)** · [Android feature list](https://github.com/jogra89/OmniPanel/releases/download/v1.0.32/FEATURES.md) · [Release notes](https://github.com/jogra89/OmniPanel/releases/tag/v1.0.32)
+**[Download OmniPanel 1.0.33 for Android](https://github.com/jogra89/OmniPanel/releases/download/v1.0.33/OmniPanel-1.0.33.apk)** · [Android feature list](https://github.com/jogra89/OmniPanel/releases/download/v1.0.33/FEATURES.md) · [Release notes](https://github.com/jogra89/OmniPanel/releases/tag/v1.0.33)
 
 ## Windows 11 x64
 
-[**Install OmniPanel for Windows · Preview 12 (.exe)**](https://github.com/jogra89/OmniPanel/releases/download/windows-v1.0-preview.12/OmniPanel-Windows-1.0-preview.12-setup-x64.exe) · [Portable ZIP](https://github.com/jogra89/OmniPanel/releases/download/windows-v1.0-preview.12/OmniPanel-Windows-1.0-preview.12-x64.zip) · [Source ZIP](https://github.com/jogra89/OmniPanel/releases/download/windows-v1.0-preview.12/OmniPanel-Windows-1.0-preview.12-source.zip)
+[**Install OmniPanel for Windows · Preview 13 (.exe)**](https://github.com/jogra89/OmniPanel/releases/download/windows-v1.0-preview.13/OmniPanel-Windows-1.0-preview.13-setup-x64.exe) · [Portable ZIP](https://github.com/jogra89/OmniPanel/releases/download/windows-v1.0-preview.13/OmniPanel-Windows-1.0-preview.13-x64.zip) · [Source ZIP](https://github.com/jogra89/OmniPanel/releases/download/windows-v1.0-preview.13/OmniPanel-Windows-1.0-preview.13-source.zip)
 
 Setup installs OmniPanel for your Windows account and adds it to Start. The portable ZIP runs after you extract the entire archive and open `app/OmniPanel.exe`. Both include the .NET runtime. Read local comics and PDFs, match editions on ComicVine, and switch between guided panels, full pages, spreads, and continuous scrolling. [Full Windows feature guide, changes and test results](https://github.com/jogra89/OmniPanel/releases/tag/windows-v1.0-preview.12) · [GitHub release](https://github.com/jogra89/OmniPanel/releases/tag/windows-v1.0-preview.12)
 
@@ -26,9 +26,11 @@ Setup installs OmniPanel for your Windows account and adds it to Start. The port
 - **Identify an issue.** Read embedded comic metadata or search ComicVine with your own API key. Compare covers, publishers and dates before you choose an issue or collection. The reader can show its synopsis, credits, publisher logo and available creator photos.
 - **Track your reading.** Resume from Continue Reading, mark comics as read, and sort folders or series by total page count.
 
-Local reading works offline. ComicVine searches and image downloads need internet access. Credits and portraits depend on the metadata and images available for each issue. [Explore all supported features](https://github.com/jogra89/OmniPanel/releases/download/v1.0.32/FEATURES.md)
+Local reading works offline. ComicVine searches and image downloads need internet access. Credits and portraits depend on the metadata and images available for each issue. [Explore all supported features](https://github.com/jogra89/OmniPanel/releases/download/v1.0.33/FEATURES.md)
 
 ## Automatic panel cropping and personal corrections
+
+The offline crop editor lets you drag any of four corners, magnify a page up to 600% of fitted size, pan, and preview the exact crop before saving corrections. [Android editor update](https://github.com/jogra89/OmniPanel/releases/tag/v1.0.33) · [Windows editor update](https://github.com/jogra89/OmniPanel/releases/tag/windows-v1.0-preview.13)
 
 Panel detection has five strengths, from **Only clear panels** to **Find every panel**. **Keep crossing speech balloons together** is a separate switch in panel-reading settings on Android and Windows. Turning it on can group two adjacent panels when a bright speech balloon crosses their shared divider. The previous combined preset becomes **Eager** with the switch on.
 
@@ -52,10 +54,10 @@ Version 1.0.29 exported all 37 pages of *W0RLDTR33 #22* on a Galaxy Tab S9 FE+. 
 Version 1.0.28 was tested on real issues in single-page mode. Six forward and six reverse swipes moved exactly six pages in each direction on both Danger Jane and Cyberpunk 2077: Jayk’s Case. Marvels page 14 has a full-page overview and four tall painted panels. Page 24 has an overview and two full-height insets.
 
 
-On a Galaxy Tab S9 FE+, OmniPanel 1.0.24 displayed all 35 pages of *Midnight Fantastic Four #2* in order through 81 guided views. Pinch zoom enlarged the artwork 2.27× in both reading modes and returned it to its original size. In 1.0.27, device tests also verified forward and reverse issue pulls, four-direction panning on a magnified page, and a live first-opening ComicVine lookup. On some irregular pages, the reader keeps overlapping panels together or shows the whole page. [Device and build checks](https://github.com/jogra89/OmniPanel/releases/download/v1.0.32/TESTING.md)
+On a Galaxy Tab S9 FE+, OmniPanel 1.0.24 displayed all 35 pages of *Midnight Fantastic Four #2* in order through 81 guided views. Pinch zoom enlarged the artwork 2.27× in both reading modes and returned it to its original size. In 1.0.27, device tests also verified forward and reverse issue pulls, four-direction panning on a magnified page, and a live first-opening ComicVine lookup. On some irregular pages, the reader keeps overlapping panels together or shows the whole page. [Device and build checks](https://github.com/jogra89/OmniPanel/releases/download/v1.0.33/TESTING.md)
 
 ## Build materials and credits
 
-OmniPanel was built with **vibe coding**. Development combined natural-language direction, AI-assisted coding and testing on a physical tablet. The release includes a rebuild kit and SHA-256 checksums for both the kit and the signed APK. [Rebuild kit](https://github.com/jogra89/OmniPanel/releases/download/v1.0.32/OmniPanel-1.0.32-rebuild-kit.zip) · [Checksums](https://github.com/jogra89/OmniPanel/releases/download/v1.0.32/SHA256SUMS.txt)
+OmniPanel was built with **vibe coding**. Development combined natural-language direction, AI-assisted coding and testing on a physical tablet. The release includes a rebuild kit and SHA-256 checksums for both the kit and the signed APK. [Rebuild kit](https://github.com/jogra89/OmniPanel/releases/download/v1.0.33/OmniPanel-1.0.33-rebuild-kit.zip) · [Checksums](https://github.com/jogra89/OmniPanel/releases/download/v1.0.33/SHA256SUMS.txt)
 
 The APK includes third-party components and fonts. Consult their bundled notices for the applicable license terms. ComicVine is a third-party service.
